@@ -9,10 +9,10 @@
 <style>
   /* ---------- Variables y base ---------- */
   :root{
-    --cielo:#4fa8e0;          /* azul de fondo */
-    --cielo-alt:#3f98d2;      /* azul alterno para separar secciones */
-    --cielo-oscuro:#2f7fb5;   /* texto sobre blanco */
-    --profundo:#17557f;       /* azul profundo (chat) */
+    --cielo:#19907A;          /* verde turquesa principal */
+    --cielo-alt:#07584D;      /* verde oscuro para separar secciones */
+    --cielo-oscuro:#07584D;   /* verde oscuro para texto sobre blanco */
+    --profundo:#07584D;       /* verde oscuro (chat) */
     --blanco:#fff;
     --serif:'Cormorant Garamond',Georgia,serif;
     --sans:'Inter',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
@@ -30,7 +30,7 @@
   /* ---------- Barra superior ---------- */
   header{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;justify-content:space-between;
     padding:max(.6rem,env(safe-area-inset-top)) var(--pad) .6rem;transition:background .3s,box-shadow .3s}
-  header.solid{background:rgba(79,168,224,.97);box-shadow:0 2px 14px rgba(0,0,0,.15)}
+  header.solid{background:rgba(7,88,77,.97);box-shadow:0 2px 14px rgba(0,0,0,.15)}
   .marca{display:flex;align-items:center;gap:.8rem;text-decoration:none}
   .logo{height:56px;width:auto;display:block;mix-blend-mode:multiply}
   .nombre{font-family:var(--serif);font-weight:700;font-size:clamp(1.15rem,2.2vw,1.7rem);line-height:1.1;text-shadow:0 1px 8px rgba(0,0,0,.3)}
@@ -43,7 +43,7 @@
   #fondo-inicio{position:fixed;inset:0;z-index:0;pointer-events:none;will-change:opacity;
     background:url('https://gaceta.politicas.unam.mx/wp-content/uploads/2023/05/3.jpg') center/cover no-repeat}
   #fondo-inicio::after{content:"";position:absolute;inset:0;
-    background:linear-gradient(180deg,rgba(40,120,180,.55),rgba(40,120,180,.35) 50%,rgba(40,120,180,.65))}
+    background:linear-gradient(180deg,rgba(25,144,122,.60),rgba(25,144,122,.55) 50%,rgba(7,88,77,.65))}
   #inicio{position:relative;z-index:1;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;
     justify-content:center;align-items:flex-start;padding:7rem var(--pad) 4rem}
   #inicio h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,7vw,5.5rem);line-height:1.05;max-width:14ch;text-shadow:0 2px 18px rgba(0,0,0,.35)}
@@ -103,7 +103,7 @@
   .cita{margin-top:1.8rem}
   .cita label{display:block;font-weight:600;margin-bottom:.6rem}
   .cita-fila{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
-  .cita select{padding:.85rem 1rem;font:1rem var(--sans);border:2px solid var(--blanco);background:var(--blanco);color:#1b4f78;min-width:14rem}
+  .cita select{padding:.85rem 1rem;font:1rem var(--sans);border:2px solid var(--blanco);background:var(--blanco);color:#07584D;min-width:14rem}
   .cita .btn{margin-top:0}
   .cita small{display:block;margin-top:.6rem;opacity:.9}
   .mapa{border:3px solid var(--blanco);min-height:340px}
@@ -112,10 +112,10 @@
   footer{position:relative;z-index:1;background:var(--profundo);padding:1.6rem;text-align:center;font-size:.9rem}
 
   /* ---------- Asistente ---------- */
-  .chat-launch{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:40;padding:.85rem 1.4rem;border:0;border-radius:2rem;background:var(--blanco);color:#1b4f78;font:700 1rem var(--sans);cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.3)}
+  .chat-launch{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:40;padding:.85rem 1.4rem;border:0;border-radius:2rem;background:var(--blanco);color:#07584D;font:700 1rem var(--sans);cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.3)}
   .chat-launch:focus-visible,.chat button:focus-visible,.chat a:focus-visible,.chat input:focus-visible{outline:3px solid #ffd35c;outline-offset:2px}
   .chat{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:calc(4.6rem + env(safe-area-inset-bottom));z-index:40;width:min(400px,calc(100vw - 2rem));
-    max-height:min(620px,calc(100vh - 6.5rem));max-height:min(620px,calc(100dvh - 6.5rem));display:flex;flex-direction:column;background:#1f6ea8;color:var(--blanco);
+    max-height:min(620px,calc(100vh - 6.5rem));max-height:min(620px,calc(100dvh - 6.5rem));display:flex;flex-direction:column;background:#19907A;color:var(--blanco);
     border:2px solid var(--blanco);border-radius:14px;box-shadow:0 10px 36px rgba(0,0,0,.4);overflow:hidden}
   .chat-head{display:flex;justify-content:space-between;align-items:center;padding:.8rem 1rem;background:var(--profundo);font-family:var(--serif);font-size:1.25rem}
   .chat-head button{background:none;border:0;color:var(--blanco);font-size:1.6rem;line-height:1;cursor:pointer}
